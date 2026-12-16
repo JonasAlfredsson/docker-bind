@@ -1,4 +1,4 @@
-BIND_VERSION="9.21.28"
+BIND_VERSION="9.21.29"
 
 .PHONY: build
 build:
